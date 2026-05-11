@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProLook Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bg-music" src="https://files.catbox.moe/p9p33w.mp3" loop preload="auto"></audio>
+    
+    <div id="toast">SUCCESS</div>
+
+    <div class="main-wrapper">
+        <div id="login-screen">
+            <h1 class="brand-title">PROLOOK</h1>
+            <p class="author-tag">VU DEP TRAI</p>
+            <div class="avatar-box">
+                <img src="https://enormous-plum-pyyecwv1qa.edgeone.app/IMG_0215.jpeg" class="avatar-img">
+            </div>
+            <div class="status-text">Nhập Key Để Vào</div>
+            <input type="text" id="keyField" class="input-box" placeholder="Nhập key tại đây...">
+            <button onclick="runLogin()" class="btn-blue">LOGIN & CHECK KEY</button>
+            <p class="contact-text">ZALO:0363411065</p>
+        </div>
+
+        <div id="loading-screen" style="display: none;">
+            <div class="spinner-box">
+                <div class="circle-border"></div>
+            </div>
+            <div class="loading-text">CHECKING DATA...</div>
+        </div>
+
+        <div id="menu-screen" style="display: none;">
+            <h1 class="brand-title">PROLOOK</h1>
+            <p class="author-tag">BY VUANHH</p>
+            
+            <div class="panel-container">
+                <div class="menu-item">
+                    <div class="item-label">🎵 Nhạc Cực Căng :))</div>
+                    <label class="switch"><input type="checkbox" onchange="handleToggle(this, 'Nhạc Cực Căng')"><span class="slider"></span></label>
+                </div>
+                <div class="menu-item">
+                    <div class="item-label">🎯 AIMLOCK VIP</div>
+                    <label class="switch"><input type="checkbox" onchange="handleToggle(this, 'AIMLOCK VIP')"><span class="slider"></span></label>
+                </div>
+                <div class="menu-item">
+                    <div class="item-label">💀 HEADLOCK 100%</div>
+                    <label class="switch"><input type="checkbox" onchange="handleToggle(this, 'HEADLOCK 100%')"><span class="slider"></span></label>
+                </div>
+                <div class="menu-item">
+                    <div class="item-label">🚀 FIX LAG TỐI ƯU</div>
+                    <label class="switch"><input type="checkbox" onchange="handleToggle(this, 'FIX LAG TỐI ƯU')"><span class="slider"></span></label>
+                </div>
+
+                <div id="action-loading" style="display: none; margin-top: 15px;">
+                    <div style="font-size: 11px; color: #00f2fe; margin-bottom: 5px;" id="loading-status">Đang nạp dữ liệu...</div>
+                    <div style="width: 100%; height: 6px; background: #222; border-radius: 10px; overflow: hidden; border: 1px solid #333;">
+                        <div id="progress-bar" style="width: 0%; height: 100%; background: linear-gradient(90deg, #00f2fe, #3b82f6); transition: 0.1s linear;"></div>
+                    </div>
+                </div>
+
+                <div class="control-btns">
+                    <button class="btn-on" onclick="masterToggle(true)">ON ALL</button>
+                    <button class="btn-off" onclick="masterToggle(false)">OFF ALL</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
